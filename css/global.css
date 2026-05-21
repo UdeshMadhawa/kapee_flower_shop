@@ -1,0 +1,65 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    background-color: #ffffff;
+}
+
+.playfair-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+.custom-btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.custom-btn:hover {
+    background-color: #e04848;
+    color: white;
+}
+/* style for promo banner bllet points*/
+.promo-section ul li i {
+    font-size:1.1rem;
+    vertical-align: middle;
+}
+/* filter navigation tab*/
+.custom-filter-nav .nav-link {
+    color: var(--text-muted); 
+    font-weight: 500;
+    font-size: 1rem;
+    padding: 5px 20px;
+    margin: 0 5px;
+    background: transparent;
+    border: none;
+    transition: color 0.3s ease;
+    cursor: pointer;
+    
+}
+.custom-filter-nav .nav-link:hover,
+.custom-filter-nav .nav-link.active {
+    color:var(--primary-color) !important;
+}
+
+/*center-section style*/
+.center-section {
+    min-height: 450px;
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../assets/images/center_image.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+ 
+}
+
+.expert-card {
+    transition: transform 0.3s ease;
+}
+
+.expert-card:hover {
+    transform: translateY(-8px);
+}
+
+

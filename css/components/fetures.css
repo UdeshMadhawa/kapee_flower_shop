@@ -1,0 +1,13 @@
+.feature-box {
+    padding: 15px;
+    transition: transform 0.3s ease;
+}
+
+.feature-box i {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.feature-box:hover i {
+    transform: translateY(-8px);
+}

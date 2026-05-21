@@ -1,0 +1,24 @@
+.hero-section {
+    min-height: 65vh; 
+    background-image: url('../../assets/images/main_image.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: var(--bg-light); 
+}
+
+.hero-content .subtitle {
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content .hero-desc {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+}
